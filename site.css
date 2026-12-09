@@ -375,10 +375,10 @@ p{margin:0}
 .ftr ul a{font-size:15px}
 .ftr ul a:hover{color:var(--steel)}
 .ftr__bot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:28px;font-size:13px;color:var(--on-dark-2)}
-.ftr__dirs{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;font-family:var(--f-display);font-size:clamp(20px,2vw,26px);letter-spacing:-.02em}
-.ftr__dirs a{display:inline-flex;align-items:center;gap:8px;transition:color .3s}
-.ftr__dirs a:hover{color:var(--mint)}
-.ftr__dirs svg{width:12px;height:12px;transition:transform .3s}
+.ftr__dirs{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:6px 14px;font-size:15px;margin-top:-8px}
+.ftr__dirs a{display:inline-flex;align-items:center;gap:6px;transition:color .3s}
+.ftr__dirs a:hover{color:var(--steel)}
+.ftr__dirs svg{width:9px;height:9px;transition:transform .3s}
 .ftr__dirs a:hover svg{transform:translate(2px,-2px)}
 .ftr__dirs span{color:var(--on-dark-2);opacity:.45}
 .ftr__soc{display:flex;gap:10px}
