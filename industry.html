@@ -5,7 +5,7 @@
 {% include seo-head.html %}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="site.css"></head>
+<link rel="stylesheet" href="site.css?v=20261209b"></head>
 <body data-page="industry" data-nav="Отрасли">
 {% include gtm-body.html %}
 <div id="site-header"></div>
@@ -26,7 +26,7 @@
 <div id="site-footer"></div>
 <script src="data.js"></script>
 <script src="icons.js"></script>
-<script src="site.js?v=20261209"></script>
+<script src="site.js?v=20261209b"></script>
 <script>
 const P=PUB;function show(){const id=location.hash.slice(1)||'gov';const x=P.industries.find(i=>i.id===id)||P.industries[0];
 document.title=x.full+' · publica';ibg.style.backgroundImage='none';iart.innerHTML=ICONS.ind(x.id);iart.classList.remove('drawn');void iart.offsetWidth;iart.classList.add('drawn');icr.textContent=x.title;ititle.textContent=x.full;ilead.textContent=x.short;
