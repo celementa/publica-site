@@ -21,7 +21,7 @@
 <div id="site-cta"></div>
 <div id="site-footer"></div>
 <script src="data.js"></script>
-<script src="site.js"></script>
+<script src="site.js?v=20261209"></script>
 <script>
 const P=PUB;
 document.getElementById('profiles').innerHTML=P.leaders.map(t=>`<div class="profile rv"><div class="profile__ph"><img src="${t.img}" alt="${t.name}" loading="lazy"></div><div class="profile__txt"><span class="role">${t.role}</span><h2 class="h-m">${t.name}</h2><span class="lbl">Опыт</span>${t.bio.map(b=>`<p>${b}</p>`).join('')}<div class="tags">${t.tags.map(x=>`<span>${x}</span>`).join('')}</div>${t.edu?`<p style="font-size:14px">${t.edu}</p>`:''}<a class="btn" href="/contact"><span class="btn__dot"></span>Связаться</a></div></div>`).join('');
